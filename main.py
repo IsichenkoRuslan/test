@@ -1,4 +1,3 @@
-
 import tkinter as tk
 import random
 
@@ -12,14 +11,14 @@ class TowerGame:
     MIN_WIDTH = 8
 
     COLORS = [
-        "#38bdf8",
+        "#000000",
         "#818cf8",
         "#a78bfa",
-        "#f472b6",
+        "#d312d3",
         "#fb7185",
-        "#fbbf24",
+        "#ffffff",
         "#34d399",
-        "#2dd4bf"
+        "#0b423b"
     ]
 
     def __init__(self, root):
